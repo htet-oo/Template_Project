@@ -1,53 +1,64 @@
-# Comida — Responsive Restaurant Website
+# Comida --- Responsive Restaurant Website
 
-A responsive multi-page restaurant website developed using HTML, CSS, and JavaScript.
+🌐 **Live Demo:** [View Live
+Website](https://htet-oo.github.io/Template_Project/)
+
+**Language:** [English](README.md) \| [日本語](README.ja.md)
+
+------------------------------------------------------------------------
+
+A responsive multi-page restaurant website developed using HTML, CSS,
+and JavaScript.
 
 ## Overview
 
-Comida is a multi-page restaurant website designed to provide a simple and user-friendly experience for customers.
+Comida is a multi-page restaurant website designed to provide a simple
+and user-friendly experience for customers.
 
-The website supports desktop, tablet, and mobile screen sizes and includes restaurant information, menu browsing, branch information, and a contact page.
+The website supports desktop, tablet, and mobile screen sizes and
+includes restaurant information, menu browsing, branch information, and
+a contact page.
 
 ## Features
 
-- Responsive design for desktop, tablet, and mobile
-- Responsive navigation menu
-- Restaurant menu browsing
-- Menu detail page
-- Image sliders
-- Menu category navigation
-- Restaurant branch information
-- Contact page
-- Interactive UI components
+-   Responsive design for desktop, tablet, and mobile
+-   Responsive navigation menu
+-   Restaurant menu browsing
+-   Menu detail page
+-   Image sliders
+-   Menu category navigation
+-   Restaurant branch information
+-   Contact page
+-   Interactive UI components
 
 ## Pages
 
-- Home
-- About Us
-- Our Menu
-- Menu Details
-- Our Branches
-- Contact Us
+-   Home
+-   About Us
+-   Our Menu
+-   Menu Details
+-   Our Branches
+-   Contact Us
 
 ## Technologies
 
-- HTML5
-- CSS3
-- JavaScript
-- jQuery
-- Slick Carousel
+-   HTML5
+-   CSS3
+-   JavaScript
+-   jQuery
+-   Slick Carousel
 
 ## What I Learned
 
 Through this project, I practiced:
 
-- Building multi-page websites with HTML
-- Creating responsive layouts with CSS
-- Using JavaScript for interactive features
-- Implementing image sliders with Slick Carousel
-- Organizing frontend project files
-- Designing layouts for different screen sizes
-- Managing a project using Git and GitHub
+-   Building multi-page websites with HTML
+-   Creating responsive layouts with CSS
+-   Using JavaScript for interactive features
+-   Implementing image sliders with Slick Carousel
+-   Organizing frontend project files
+-   Designing layouts for different screen sizes
+-   Managing a project using Git and GitHub
 
 ## Screenshots
 
@@ -73,12 +84,12 @@ Through this project, I practiced:
 
 ## Future Improvements
 
-- Add an online ordering system
-- Add customer authentication
-- Connect the website to a backend API
-- Add database integration
-- Improve accessibility
-- Add additional interactive features
+-   Add an online ordering system
+-   Add customer authentication
+-   Connect the website to a backend API
+-   Add database integration
+-   Improve accessibility
+-   Add additional interactive features
 
 ## Author
 
